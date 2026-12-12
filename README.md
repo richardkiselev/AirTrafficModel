@@ -14,6 +14,6 @@ Potential ideas for improvement:
 - Different types of planes. Faster, slower, more passengers
 - Similarly to airport weight, have there be more domestic than international flights
 
-Setup: go to the GitHub Pages link ()
+Setup: go to the GitHub Pages link (https://richardkiselev.github.io/AirTrafficModel/)
 
 Note: while this WAS inspired by work I did in class, this is NOT SCHOOLWORK. I AM DOING THIS INDEPENDENTLY. 
